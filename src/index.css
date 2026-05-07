@@ -1,0 +1,168 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 5.9% 10%;
+    --radius: 0.625rem;
+
+    /* Custom colors */
+    --deep-navy: #1B3A5C;
+    --coral-red: #FF5C5C;
+    --lime-green: #4CAF50;
+    --warm-gray: #6B7280;
+    --soft-blue: #4A90D9;
+    --soft-teal: #3DBDB4;
+    --sunny-yellow: #FFD93D;
+    --light-coral: #FFB5B5;
+    --mint-green: #E8F5E9;
+    --sky-cream: #F0F7FF;
+    --warm-yellow-bg: #FFF9E6;
+    --soft-lavender: #F5F0FF;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Nunito', 'Comic Neue', 'Trebuchet MS', 'Arial Rounded MT Bold', sans-serif;
+    overflow: hidden;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  * {
+    @apply border-border;
+  }
+}
+
+@layer utilities {
+  .font-comic {
+    font-family: 'Comic Neue', 'Nunito', cursive;
+  }
+
+  .font-nunito {
+    font-family: 'Nunito', 'Comic Neue', sans-serif;
+  }
+
+  .text-deep-navy {
+    color: var(--deep-navy);
+  }
+
+  .text-coral-red {
+    color: var(--coral-red);
+  }
+
+  .text-lime-green {
+    color: var(--lime-green);
+  }
+
+  .text-warm-gray {
+    color: var(--warm-gray);
+  }
+
+  .text-soft-blue {
+    color: var(--soft-blue);
+  }
+
+  .text-soft-teal {
+    color: var(--soft-teal);
+  }
+
+  .text-sunny-yellow {
+    color: var(--sunny-yellow);
+  }
+
+  .bg-mint-green {
+    background-color: var(--mint-green);
+  }
+
+  .bg-soft-blue {
+    background-color: var(--soft-blue);
+  }
+
+  .bg-sky-cream {
+    background-color: var(--sky-cream);
+  }
+
+  .border-mint {
+    border-color: #C8E6C9;
+  }
+
+  .glow-coral {
+    text-shadow: 0 0 20px rgba(255, 92, 92, 0.5), 0 0 40px rgba(255, 92, 92, 0.3);
+  }
+
+  .glow-yellow {
+    text-shadow: 0 0 15px rgba(255, 217, 61, 0.6), 0 0 30px rgba(255, 217, 61, 0.3);
+  }
+
+  /* Fraction line styling */
+  .fraction {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    margin: 0 0.15em;
+  }
+
+  .fraction-numerator {
+    display: block;
+    text-align: center;
+    padding: 0 0.2em 0.1em;
+    border-bottom: 3px solid var(--deep-navy);
+    font-size: 0.85em;
+  }
+
+  .fraction-denominator {
+    display: block;
+    text-align: center;
+    padding: 0.1em 0.2em 0;
+    font-size: 0.85em;
+  }
+
+  .fraction .text-coral-red {
+    border-bottom-color: var(--coral-red);
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
